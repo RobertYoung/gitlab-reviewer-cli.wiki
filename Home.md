@@ -17,7 +17,7 @@ and installation, start with the
 | [Getting Started](Getting-Started) | Install, token setup, your first review end to end |
 | [TUI Guide](TUI-Guide) | Every screen and keybinding: browsing, reviewing, curating, chat, approvals |
 | [GUI Guide](GUI-Guide) | The browser frontend: launching, screens, shortcuts, its security model |
-| [Headless Mode](Headless-Mode) | `gitlab-reviewer review`: non-interactive reviews for CI jobs and scripting |
+| [Headless Mode](Headless-Mode) | `gitlab-reviewer review`: non-interactive reviews for CI jobs and scripting, and the agent-driven triage, publish, and approve loop |
 | [Review Agents](Review-Agents) | Built-in reviewers, per-scan selection, cost control, writing your own agents |
 | [MCP Servers](MCP-Servers) | Granting the review session live reference material, safely |
 | [Checkout Modes](Checkout-Modes) | Managed clones vs your own, the cache, worktrees, local overlays |
@@ -31,7 +31,7 @@ and installation, start with the
 | Page | What it covers |
 |---|---|
 | [Configuration Reference](Configuration-Reference) | Every key, environment variable, flag, default, and validation rule |
-| [CLI Reference](CLI-Reference) | All commands: the TUI, `gui`, `review`, `config`, `cache`, `version` |
+| [CLI Reference](CLI-Reference) | All commands: the TUI, `gui`, `review`, `mr`, `config`, `cache`, `version` |
 
 ## Design documentation
 
